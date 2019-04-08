@@ -13,4 +13,5 @@
 6. As a user, I want to comment under my friends' tweets.
 ***
 ## Burndown chart
+scrum 1
 [![Screen-Shot-2019-04-08-at-8-54-37-AM.png](https://i.postimg.cc/cLcb7kHB/Screen-Shot-2019-04-08-at-8-54-37-AM.png)](https://postimg.cc/ZWCH4c6W)
