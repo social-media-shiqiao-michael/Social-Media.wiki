@@ -26,3 +26,8 @@ During the second scrum,
 [![Screen-Shot-2019-04-16-at-2-15-37-PM.png](https://i.postimg.cc/C1jDxwf9/Screen-Shot-2019-04-16-at-2-15-37-PM.png)](https://postimg.cc/WF1t9L87)
 
 During the third scrum, 
+
+## Scrum 4
+[![Screen-Shot-2019-04-16-at-2-24-27-PM.png](https://i.postimg.cc/xdBhS3Kt/Screen-Shot-2019-04-16-at-2-24-27-PM.png)](https://postimg.cc/94tJdTg7)
+
+During the forth scrum, 
