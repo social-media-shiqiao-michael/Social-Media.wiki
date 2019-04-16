@@ -21,3 +21,8 @@ During the first scrum, we were able to get the first model of our website up an
 [![Screen-Shot-2019-04-10-at-1-50-56-PM.png](https://i.postimg.cc/2yxxp9dY/Screen-Shot-2019-04-10-at-1-50-56-PM.png)](https://postimg.cc/fSJdmKgq)
 
 During the second scrum, 
+
+## Scrum 3
+[![Screen-Shot-2019-04-16-at-2-15-37-PM.png](https://i.postimg.cc/C1jDxwf9/Screen-Shot-2019-04-16-at-2-15-37-PM.png)](https://postimg.cc/WF1t9L87)
+
+During the third scrum, 
