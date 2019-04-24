@@ -31,3 +31,13 @@ During the third scrum,
 [![Screen-Shot-2019-04-16-at-2-24-27-PM.png](https://i.postimg.cc/xdBhS3Kt/Screen-Shot-2019-04-16-at-2-24-27-PM.png)](https://postimg.cc/94tJdTg7)
 
 During the forth scrum, 
+
+## Scrum 5
+[![Screen-Shot-2019-04-24-at-1-43-05-PM.png](https://i.postimg.cc/wBgyLj9R/Screen-Shot-2019-04-24-at-1-43-05-PM.png)](https://postimg.cc/nXShtZjn)
+
+During the fifth scrum, 
+
+## Scrum 6
+[![Screen-Shot-2019-04-24-at-1-43-05-PM.png](https://i.postimg.cc/wBgyLj9R/Screen-Shot-2019-04-24-at-1-43-05-PM.png)](https://postimg.cc/nXShtZjn)
+
+During the sixth scrum, 
