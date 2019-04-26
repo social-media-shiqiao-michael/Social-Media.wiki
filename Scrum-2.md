@@ -1,3 +1,3 @@
 [![Screen-Shot-2019-04-10-at-1-50-56-PM.png](https://i.postimg.cc/2yxxp9dY/Screen-Shot-2019-04-10-at-1-50-56-PM.png)](https://postimg.cc/fSJdmKgq)
 
-During the second scrum, we 
+During the second scrum, we did a little bit of css on the buttons. We changed the shapes of the buttons so the the website is not only a structure. Sentances like " send a message for the world to view" can never fail to attract the users. After today's scrum, we have a prototype of a social media website. 
