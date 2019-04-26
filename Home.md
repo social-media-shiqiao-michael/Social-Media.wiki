@@ -3,8 +3,8 @@
 ***
 
 ## Roles
-### Shiqiao: Github owner, scrum master
-### Michael: Coder, tester
+### Shiqiao: Github owner, Scrum master
+### Michael: Coder, Product Owner
 
 
 
