@@ -5,4 +5,4 @@
 # Scrum Reflection
 Neither me or Shiqiao were able to work on the website this class do to the english field trip to Stratford for the play Othello. I gave the play a 3 monkeys out of 10
 
-https://i.postimg.cc/nr8ww19J/download.png
+[download.png](https://postimg.cc/CBNNRk4P)
