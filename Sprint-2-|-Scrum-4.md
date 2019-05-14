@@ -1,4 +1,5 @@
 # Burndown Chart
+[![Screen-Shot-2019-05-14-at-9-35-38-AM.png](https://i.postimg.cc/Y0mrg7Tx/Screen-Shot-2019-05-14-at-9-35-38-AM.png)](https://postimg.cc/1Vs1hkmg)
 
 # Objectives & Work Distribution
 * Push Data Buttons - Shiqiao
