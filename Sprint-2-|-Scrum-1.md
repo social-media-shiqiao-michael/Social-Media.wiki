@@ -1,5 +1,5 @@
 # Burndown Chart
-[Screen-Shot-2019-05-08-at-11-42-09-AM.png](https://postimg.cc/ct0kYD5M)
+[![Screen-Shot-2019-05-08-at-11-42-09-AM.png](https://i.postimg.cc/NFsrY5nz/Screen-Shot-2019-05-08-at-11-42-09-AM.png)](https://postimg.cc/LYWs362t)
 
 # Objectives & Work Distribution
 * Create new GitHub wiki pages - Michael
