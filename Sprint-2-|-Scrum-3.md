@@ -1,5 +1,5 @@
 # Burndown Chart
-[![Screen-Shot-2019-05-14-at-8-50-25-AM.png](https://i.postimg.cc/rmRS3X5d/Screen-Shot-2019-05-14-at-8-50-25-AM.png)](https://postimg.cc/Pphpv73h)
+[![Screen-Shot-2019-05-14-at-9-28-38-AM.png](https://i.postimg.cc/fbxRqMbq/Screen-Shot-2019-05-14-at-9-28-38-AM.png)](https://postimg.cc/SXx4JFCc)
 # Objectives & Work Distribution
 
 # Scrum Reflection
