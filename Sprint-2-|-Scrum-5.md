@@ -5,5 +5,5 @@ Create likes counter code - Shiqiao
 Start Presentation for sprint review and reflection - Michael
 Update Github Wiki - Michael
 
-# Sprint Reflection
+# Scrum Reflection
 
