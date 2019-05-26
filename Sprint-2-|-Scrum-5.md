@@ -6,4 +6,4 @@ Start Presentation for sprint review and reflection - Michael
 Update Github Wiki - Michael
 
 # Scrum Reflection
-
+In this scrum Shiqiao was unable to get the likes/dislikes code working, although he had done extensive research and was confident that it would be completed by the end of the final scrum. Michael worked on more CSS for the website as well as updating the wiki, and looking at the presentation rubric on gameof5 for the sprint reflection and review.
